@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mahmud Estates — Private Real Estate</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@200;300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  </head>
+  <body>
+    <!-- Cursor -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+      <a href="#" class="nav-logo">Mahmud Estates<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#properties">Properties</a></li>
+        <li><a href="#process">Our Process</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta">Private Enquiry</a>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-bg" id="heroBg"></div>
+      <div class="hero-content">
+        <div class="hero-eyebrow">
+          <div class="hero-eyebrow-line"></div>
+          <span class="hero-eyebrow-text"
+            >Est. 1998 &nbsp;·&nbsp; Private Estates</span
+          >
+        </div>
+        <h1 class="hero-title">
+          <span class="line" id="heroLine1">Where <em>Excellence</em></span>
+          <span class="line" id="heroLine2">Finds Its</span>
+          <span class="line" id="heroLine3">Home.</span>
+        </h1>
+        <p class="hero-sub" id="heroSub">
+          Curating the world's most extraordinary residences for a discerning
+          clientele since 1998. Your legacy begins here.
+        </p>
+        <div class="hero-actions" id="heroActions">
+          <a href="#properties" class="btn-primary">Explore Portfolio</a>
+          <a href="#process" class="btn-secondary">
+            Our Philosophy
+            <svg width="18" height="10" viewBox="0 0 18 10" fill="none">
+              <path
+                d="M1 5H17M13 1L17 5L13 9"
+                stroke="#C9A96E"
+                stroke-width="1"
+                stroke-linecap="round"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div class="hero-scroll-hint" id="heroScroll">
+        <div class="scroll-line"></div>
+        <span class="scroll-text">Scroll</span>
+      </div>
+    </section>
+
+    <!-- Ticker -->
+    <div class="ticker">
+      <div class="ticker-inner">
+        <span class="ticker-item"
+          >Lagos Island <span class="ticker-sep">✦</span></span
+        >
+        <span class="ticker-item"
+          >Banana Island <span class="ticker-sep">✦</span></span
+        >
+        <span class="ticker-item">Ikoyi <span class="ticker-sep">✦</span></span>
+        <span class="ticker-item"
+          >Lekki Phase 1 <span class="ticker-sep">✦</span></span
+        >
+        <span class="ticker-item">Ajah <span class="ticker-sep">✦</span></span>
+        <span class="ticker-item"
+          >Palm Beach <span class="ticker-sep">✦</span></span
+        >
+        <span class="ticker-item">
+          Gbagada <span class="ticker-sep">✦</span></span
+        >
+        <span class="ticker-item">Lotto <span class="ticker-sep">✦</span></span>
+        <span class="ticker-item"
+          >Apapa <span class="ticker-sep">✦</span></span
+        >
+        <span class="ticker-item"
+          >TBS <span class="ticker-sep">✦</span></span
+        >
+        <span class="ticker-item"
+          >Onipan <span class="ticker-sep">✦</span></span
+        >
+        <span class="ticker-item"
+          >Bariga <span class="ticker-sep">✦</span></span
+        >
+        <span class="ticker-item"
+          >Oshodi <span class="ticker-sep">✦</span></span
+        >
+        <span class="ticker-item"
+          >Palm Beach <span class="ticker-sep">✦</span></span
+        >
+        <span class="ticker-item"
+          > Marina <span class="ticker-sep">✦</span></span
+        >
+        <span class="ticker-item">Aspen <span class="ticker-sep">✦</span></span>
+      </div>
+    </div>
+
+    <!-- Philosophy -->
+    <section class="philosophy" id="about">
+      <div class="section-inner">
+        <div class="philosophy-grid">
+          <div class="reveal-left">
+            <div class="section-eyebrow">
+              <div class="section-eyebrow-line"></div>
+              <span class="section-eyebrow-text">Our Philosophy</span>
+            </div>
+            <h2 class="philosophy-heading">
+              Beyond property,<br />
+              we curate <em>lifestyles</em>.
+            </h2>
+          </div>
+          <div class="reveal-right">
+            <p class="philosophy-body">
+              Mahmud Estates was founded on the belief that the acquisition of an
+              exceptional home is a deeply personal journey. We serve as trusted
+              advisors, confidants, and negotiators for those who demand nothing
+              less than the finest.
+            </p>
+            <div class="philosophy-detail">
+              <div class="philosophy-detail-num">01</div>
+              <div class="philosophy-detail-text">
+                <strong>Absolute Discretion</strong>
+                Every transaction is handled with the highest level of
+                confidentiality, protecting your interests at every stage.
+              </div>
+            </div>
+            <div class="philosophy-detail">
+              <div class="philosophy-detail-num">02</div>
+              <div class="philosophy-detail-text">
+                <strong>Global Reach</strong>
+                Our network spans 34 countries, granting access to off-market
+                properties never seen by the public.
+              </div>
+            </div>
+            <div class="philosophy-detail">
+              <div class="philosophy-detail-num">03</div>
+              <div class="philosophy-detail-text">
+                <strong>Legacy Thinking</strong>
+                We guide clients not just in acquisition, but in building
+                generational wealth through architectural assets.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Properties -->
+    <section class="properties" id="properties">
+      <div class="section-inner">
+        <div class="properties-header">
+          <div>
+            <div class="section-eyebrow reveal">
+              <div class="section-eyebrow-line"></div>
+              <span class="section-eyebrow-text">Featured Residences</span>
+            </div>
+            <h2 class="properties-title reveal-up">
+              Selected <em>Masterpieces</em>
+            </h2>
+          </div>
+          <a href="#" class="properties-link reveal">
+            View Full Portfolio
+            <svg width="20" height="10" viewBox="0 0 20 10" fill="none">
+              <path
+                d="M1 5H19M15 1L19 5L15 9"
+                stroke="#C9A96E"
+                stroke-width="1"
+                stroke-linecap="round"
+              />
+            </svg>
+          </a>
+        </div>
+        <div class="properties-grid">
+          <div class="property-card reveal-up" style="--delay: 0s">
+            <div
+              class="property-card-img"
+              style="
+                background-image: url(&quot;https://images.unsplash.com/photo-1613977257363-707ba9348227?w=1200&q=85&quot;);
+              "
+            ></div>
+            <div class="property-card-overlay"></div>
+            <div class="property-card-body">
+              <div class="property-tag">Ido</div>
+              <div class="property-name">Sostain</div>
+              <div class="property-location">Iyana Ipaja</div>
+              <div class="property-details">
+                <div class="property-detail"><span>7</span>Bedrooms</div>
+                <div class="property-detail">
+                  <span>940 m²</span>Living Area
+                </div>
+                <div class="property-detail">
+                  <span>Sea View</span>Palm Beach Access
+                </div>
+              </div>
+              <div class="property-price"> ₦ 38,500,000</div>
+            </div>
+          </div>
+          <div class="property-card reveal-up" style="--delay: 0.1s">
+            <div
+              class="property-card-img"
+              style="
+                background-image: url(&quot;https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900&q=80&quot;);
+              "
+            ></div>
+            <div class="property-card-overlay"></div>
+            <div class="property-card-body">
+              <div class="property-tag">Exclusive</div>
+              <div class="property-name">The Lexington</div>
+              <div class="property-location">Lekki Phase 1</div>
+              <div class="property-details">
+                <div class="property-detail"><span>5</span>Bedrooms</div>
+                <div class="property-detail">
+                  <span>620 m²</span>Living Area
+                </div>
+              </div>
+              <div class="property-price"> ₦ 22,000,000</div>
+            </div>
+          </div>
+          <div class="property-card reveal-up" style="--delay: 0.2s">
+            <div
+              class="property-card-img"
+              style="
+                background-image: url(&quot;https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=900&q=80&quot;);
+              "
+            ></div>
+            <div class="property-card-overlay"></div>
+            <div class="property-card-body">
+              <div class="property-tag">New Listing</div>
+              <div class="property-name">Banana Island</div>
+              <div class="property-location">Lekki Phase 1</div>
+              <div class="property-details">
+                <div class="property-detail"><span>8</span>Bedrooms</div>
+                <div class="property-detail">
+                  <span>1,100 m²</span>Living Area
+                </div>
+              </div>
+              <div class="property-price"> ₦ 47,000,000</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats">
+      <div class="section-inner">
+        <div class="stats-grid">
+          <div class="stat-item reveal-up">
+            <div class="stat-num">
+              <span class="count-up" data-target="12">0</span
+              ><span class="stat-suffix">B+</span>
+            </div>
+            <div class="stat-label">Total Transaction Value</div>
+          </div>
+          <div class="stat-item reveal-up">
+            <div class="stat-num">
+              <span class="count-up" data-target="34">0</span
+              ><span class="stat-suffix"></span>
+            </div>
+            <div class="stat-label">Countries of Presence</div>
+          </div>
+          <div class="stat-item reveal-up">
+            <div class="stat-num">
+              <span class="count-up" data-target="820">0</span
+              ><span class="stat-suffix">+</span>
+            </div>
+            <div class="stat-label">Estates Acquired</div>
+          </div>
+          <div class="stat-item reveal-up">
+            <div class="stat-num">
+              <span class="count-up" data-target="26">0</span
+              ><span class="stat-suffix">yr</span>
+            </div>
+            <div class="stat-label">Years of Excellence</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section class="process" id="process">
+      <div class="section-inner">
+        <div class="process-heading">
+          <div class="section-eyebrow" style="justify-content: center">
+            <div class="section-eyebrow-line"></div>
+            <span class="section-eyebrow-text">How We Work</span>
+            <div class="section-eyebrow-line"></div>
+          </div>
+          <h2 class="process-title reveal-up">The <em>Mahmud Estates</em> Experience</h2>
+          <p class="process-sub reveal">
+            A journey of four steps, a lifetime of result.
+          </p>
+        </div>
+        <div class="process-steps">
+          <div class="process-step reveal-up">
+            <div class="process-step-num">I</div>
+            <div class="process-step-title">Private Consultation</div>
+            <p class="process-step-text">
+              An intimate conversation to understand your vision, requirements,
+              and the life you wish to lead.
+            </p>
+          </div>
+          <div class="process-step reveal-up">
+            <div class="process-step-num">II</div>
+            <div class="process-step-title">Curated Selection</div>
+            <p class="process-step-text">
+              We present a handpicked selection of properties, including
+              off-market gems inaccessible elsewhere.
+            </p>
+          </div>
+          <div class="process-step reveal-up">
+            <div class="process-step-num">III</div>
+            <div class="process-step-title">Expert Negotiation</div>
+            <p class="process-step-text">
+              Our advisors leverage decades of relationships to secure the most
+              favourable terms on your behalf.
+            </p>
+          </div>
+          <div class="process-step reveal-up">
+            <div class="process-step-num">IV</div>
+            <div class="process-step-title">Seamless Completion</div>
+            <p class="process-step-text">
+              From legal coordination to interior partnerships, every detail is
+              handled with white-glove precision.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonial -->
+    <section class="testimonial">
+      <div class="section-inner">
+        <div class="testimonial-divider reveal"></div>
+        <blockquote class="testimonial-quote reveal-up">
+          "Working with Mahmud is simply a transaction — it was the
+          beginning of a chapter in my family's story. Their ability to
+          anticipate needs I hadn't yet articulated is unparalleled."
+        </blockquote>
+        <div class="testimonial-author reveal">
+          <span class="testimonial-name">Alexander Morufdeen>
+          <span class="testimonial-role"
+            >Acquired: Banana Island· 2023</span
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section" id="contact">
+      <div class="cta-bg"></div>
+      <div class="section-inner">
+        <div class="section-eyebrow" style="justify-content: center">
+          <div class="section-eyebrow-line"></div>
+          <span class="section-eyebrow-text">Begin Your Journey</span>
+          <div class="section-eyebrow-line"></div>
+        </div>
+        <h2 class="cta-title reveal-up">Your <em>Dream</em><br />Awaits.</h2>
+        <p class="cta-sub reveal">
+          Whether you are acquiring, selling, or simply exploring possibilities,
+          we invite you to open a private conversation.
+        </p>
+        <div class="cta-actions reveal-up">
+          <a href="mailto:enquiry@mahmudestates.com" class="btn-primary"
+            >Request a Consultation</a
+          >
+          <a href="tel:+2342071234567" class="btn-outline">+234 207 123 4567</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-brand">
+        <div class="footer-logo">Mahmud Estates</span></div>
+        <p class="footer-tagline">
+          The world's most exceptional residences, for a discerning few. Private
+          real estate advisory since 1998.
+        </p>
+        <div class="footer-socials">
+          <a class="footer-social" href="#" aria-label="Instagram">In</a>
+          <a class="footer-social" href="#" aria-label="LinkedIn">Li</a>
+          <a class="footer-social" href="#" aria-label="WeChat">Wc</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Properties</div>
+        <ul class="footer-links">
+          <li><a href="#">For Sale</a></li>
+          <li><a href="#">Off-Market</a></li>
+          <li><a href="#">New Listings</a></li>
+          <li><a href="#">Sold Portfolio</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Company</div>
+        <ul class="footer-links">
+          <li><a href="#">Our Story</a></li>
+          <li><a href="#">Advisory Team</a></li>
+          <li><a href="#">Global Offices</a></li>
+          <li><a href="#">Press & Media</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Services</div>
+        <ul class="footer-links">
+          <li><a href="#">Acquisition</a></li>
+          <li><a href="#">Disposition</a></li>
+          <li><a href="#">Portfolio Review</a></li>
+          <li><a href="#">Property Management</a></li>
+        </ul>
+      </div>
+    </footer>
+    <div class="footer-bottom">
+      <span class="footer-copy"
+        >© 2026 Mahmud Estates. All rights reserved. Regulated by RICS.</span
+      >
+      <span class="footer-copy"
+        >Privacy Policy &nbsp;·&nbsp; Terms of Service</span
+      >
+    </div>
+  </body>
+</html>
